@@ -15,7 +15,7 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "com.nexus.gamingdashboard",
+      "package": "com.gamedash.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#0b0e0b"
@@ -26,8 +26,11 @@
     },
     "extra": {
       "eas": {
-        "projectId": "552890b3-14cb-4221-9f3f-e3bb8c16182e"
+        "projectId": "YOUR_ACTUAL_PROJECT_ID_HERE"
       }
     }
+  },
+  "cli": {
+    "appVersionSource": "remote"
   }
 }
