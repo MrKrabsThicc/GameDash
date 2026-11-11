@@ -10,7 +10,11 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "com.gamedash.app"
+      "package": "com.gamedash.app",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ]
     },
     "extra": {
       "eas": {
