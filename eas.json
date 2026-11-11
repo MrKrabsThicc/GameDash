@@ -10,15 +10,11 @@
     },
     "preview": {
       "distribution": "internal",
-      "env": {
-        "EAS_BUILD_NODE_VERSION": "22.13.0"
-      }
+      "node": "22.13.0"
     },
     "production": {
       "distribution": "internal",
-      "env": {
-        "EAS_BUILD_NODE_VERSION": "22.13.0"
-      }
+      "node": "22.13.0"
     }
   }
 }
