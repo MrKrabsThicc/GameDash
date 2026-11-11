@@ -4,17 +4,15 @@
     "appVersionSource": "remote"
   },
   "build": {
-    "development": {
-      "developmentClient": true,
-      "distribution": "internal"
-    },
     "preview": {
       "distribution": "internal",
-      "node": "22.13.0"
+      "node": "22.13.0",
+      "preInstall": "npm install"
     },
     "production": {
       "distribution": "internal",
-      "node": "22.13.0"
+      "node": "22.13.0",
+      "preInstall": "npm install"
     }
   }
 }
