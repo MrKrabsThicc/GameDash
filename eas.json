@@ -7,12 +7,12 @@
     "preview": {
       "distribution": "internal",
       "node": "22.13.0",
-      "preInstall": "npm install"
+      "beforeInstall": "npm install"
     },
     "production": {
       "distribution": "internal",
       "node": "22.13.0",
-      "preInstall": "npm install"
+      "beforeInstall": "npm install"
     }
   }
 }
