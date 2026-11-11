@@ -5,25 +5,12 @@
     "owner": "mrkrabsthicc182s-team",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#0b0e0b"
-    },
     "ios": {
       "supportsTablet": true
     },
     "android": {
-      "package": "com.gamedash.app",
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#0b0e0b"
-      }
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
+      "package": "com.gamedash.app"
     },
     "extra": {
       "eas": {
