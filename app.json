@@ -29,8 +29,5 @@
         "projectId": "552890b3-14cb-4221-9f3f-e3bb8c16182e"
       }
     }
-  },
-  "cli": {
-    "appVersionSource": "remote"
   }
 }
